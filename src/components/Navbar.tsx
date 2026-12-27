@@ -15,7 +15,7 @@ function Navbar() {
           <Link to="/login" className="text-gray-600 hover:text-black">
             Login
           </Link>
-          <Link to="/register" className="rounded-lg bg-blue-600 px-4 py-2 text-white hover:bg-blue-700">
+          <Link to="/register" className="rounded-4xl bg-blue-600 px-4 py-2 text-white hover:bg-blue-700">
             Get Started
           </Link>
         </div>

@@ -16,13 +16,13 @@ function Hero() {
           <div className="my-4 flex flex-wrap gap-3">
             <Link
               to="/register"
-              className="text-lg bg-blue-500 text-white rounded-xl px-8 py-3 font-bold mr-3 hover:opacity-80"
+              className="text-lg bg-blue-500 text-white rounded-4xl px-8 py-3 font-bold mr-3 hover:opacity-80"
             >
               Start Writing
             </Link>
             <Link
               to="/explore"
-              className="text-lg bg-black text-white rounded-xl px-8 py-3 font-bold hover:opacity-80"
+              className="text-lg bg-black text-white rounded-4xl px-8 py-3 font-bold hover:opacity-80"
             >
               Explore Stories
             </Link>
