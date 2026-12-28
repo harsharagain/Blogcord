@@ -69,7 +69,7 @@ function Navbar() {
 
       {/* Mobile navigation */}
       {menuOpen && (
-        <div className="flex flex-col gap-4 border-t border-gray-200 bg-white px-6 py-5 md:hidden">
+        <div className="flex flex-col items-start gap-4 border-t border-gray-200 bg-white px-6 py-5 md:hidden">
           <Link
             to="/"
             onClick={handleHomeClick}
