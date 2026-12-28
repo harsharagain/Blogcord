@@ -21,7 +21,7 @@ function Hero() {
               Start Writing
             </Link>
             <Link
-              to="/explore"
+              to="/#explore"
               className="text-lg bg-black text-white rounded-4xl px-8 py-3 font-bold hover:opacity-80"
             >
               Explore Stories

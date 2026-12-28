@@ -5,19 +5,35 @@ function Footer() {
   const footerLinks = [
     {
       title: "Product",
-      links: ["Explore", "Write a Story"],
+      links: [
+        { name: "Explore", path: "/#explore" },
+        { name: "Write a Story", path: "/write" },
+      ],
     },
     {
       title: "Company",
-      links: ["About", "Our Story", "Contact"],
+      links: [
+        { name: "About", path: "/about" },
+        { name: "Our Story", path: "/our-story" },
+        { name: "Contact", path: "/contact" },
+      ],
     },
     {
       title: "Resources",
-      links: ["Blog", "Help Center", "Community", "Feedback"],
+      links: [
+        { name: "Blog", path: "/blog" },
+        { name: "Help Center", path: "/help" },
+        { name: "Community", path: "/community" },
+        { name: "Feedback", path: "/feedback" },
+      ],
     },
     {
       title: "Legal",
-      links: ["Terms of Service", "Privacy Policy", "Cookie Policy"],
+      links: [
+        { name: "Terms of Service", path: "/terms" },
+        { name: "Privacy Policy", path: "/privacy" },
+        { name: "Cookie Policy", path: "/cookies" },
+      ],
     },
   ];
 
@@ -47,12 +63,12 @@ function Footer() {
 
               <ul className="space-y-3">
                 {group.links.map((link) => (
-                  <li key={link}>
+                  <li key={link.name}>
                     <Link
-                      to="/"
+                      to={link.path}
                       className="text-sm text-gray-500 transition-colors hover:text-black"
                     >
-                      {link}
+                      {link.name}
                     </Link>
                   </li>
                 ))}
