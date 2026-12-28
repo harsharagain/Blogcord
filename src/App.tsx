@@ -3,6 +3,7 @@ import Home from "./pages/Home"
 import Login from "./pages/Login"
 import Register from "./pages/Register"
 import PostDetail from "./pages/PostDetail"
+import ScrollToTop from "./components/ScrollToTop"
 
 function App() {
   return (
@@ -13,6 +14,7 @@ function App() {
         <Route path="/register" element={<Register />} />
         <Route path="/posts/:id" element={<PostDetail />} />
       </Routes>
+      <ScrollToTop />
     </BrowserRouter>
   )
 }
