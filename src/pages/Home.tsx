@@ -9,7 +9,10 @@ function Home() {
       <Navbar />
       <main>
         <Hero />
-        <section className="mx-auto max-w-7xl px-6 py-16">
+        <section
+          id="explore"
+          className="mx-auto max-w-7xl px-6 py-16 scroll-mt-5"
+        >
           <div className="mb-10">
             <h2 className="text-3xl font-bold md:text-5xl">Explore Stories</h2>
             <p className="mt-2 text-gray-500">
