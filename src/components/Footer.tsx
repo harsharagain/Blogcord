@@ -48,7 +48,7 @@ function Footer() {
               <img src={logo} alt="Blogcord" className="w-40" />
             </Link>
 
-            <p className="mt-4 max-w-lg text-sm leading-relaxed text-gray-500">
+            <p className="mt-4 max-w-xs text-sm leading-relaxed text-gray-500">
               A place to share ideas, discover perspectives, and tell stories
               that matter.
             </p>
