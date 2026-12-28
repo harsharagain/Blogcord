@@ -1,12 +1,17 @@
 import type { Post } from "../types/Post";
+import { Link } from "react-router-dom";
 
 type PostCardProps = {
   post: Post;
 };
 
 function PostCard({ post }: PostCardProps) {
+
   return (
-    <article className="group flex h-full flex-col overflow-hidden rounded-xl border border-gray-200 transition-all duration-300 hover:-translate-y-1 hover:shadow-lg">
+    <Link
+      to={`/posts/${post.id}`}
+      className="cursor-pointer group flex h-full flex-col overflow-hidden rounded-xl border border-gray-200 transition-all duration-300 hover:-translate-y-1 hover:shadow-lg focus-visible:outline-2 focus-visible:outline-blue-500"
+    >
 
       {/* Cover image */}
       {post.coverImage ? (
@@ -36,8 +41,7 @@ function PostCard({ post }: PostCardProps) {
           <time dateTime={post.createdAt}>{post.createdAt}</time>
         </div>
       </div>
-
-    </article>
+    </Link>
   );
 }
 
