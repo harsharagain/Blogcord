@@ -1,6 +1,7 @@
 import Navbar from "../components/Navbar";
 import Hero from "../components/Hero";
 import PostCard from "../components/PostCard";
+import Footer from "../components/Footer"
 import { posts } from "../data/posts";
 
 function Home() {
@@ -27,6 +28,7 @@ function Home() {
           </div>
         </section>
       </main>
+      <Footer />
     </>
   );
 }
