@@ -27,8 +27,16 @@ function PostDetail() {
 
       <article className="mx-auto max-w-3xl px-6 py-5">
         <div className="flex items-center justify-between mt-6">
-          <Link to="./" className="text-sm font-semibold text-white bg-red-400 hover:opacity-80 px-5 py-2 rounded-lg">By {post.author}</Link>
-          <time dateTime={post.createdAt} className="text-sm text-white font-semibold bg-red-400 px-5 py-2 rounded-lg">
+          <Link
+            to="./"
+            className="text-sm font-semibold text-white bg-red-400 hover:opacity-80 px-5 py-2 rounded-lg"
+          >
+            By {post.author}
+          </Link>
+          <time
+            dateTime={post.createdAt}
+            className="text-sm text-white font-semibold bg-red-400 px-5 py-2 rounded-lg"
+          >
             {formatDate(post.createdAt)}
           </time>
         </div>
@@ -41,12 +49,17 @@ function PostDetail() {
           />
         )}
 
-        <h1 className="mt-5 text-4xl font-bold leading-tight text-black">{post.title}</h1>
+        <h1 className="mt-5 text-4xl font-bold leading-tight text-black">
+          {post.title}
+        </h1>
         <p className="mt-2 text-lg text-gray-600">{post.description}</p>
-        <div className="mt-5 pt-5 space-y-6 text-base leading-8 text-gray-700 border-t-4 border-gray-500">
+        <div className="mx-auto mt-8 max-w-2xl space-y-6 text-base leading-8 text-gray-700 border-t-4 border-gray-500 pt-5">
           {post.content.split("\n\n").map((paragraph, index) =>
             paragraph.startsWith("##") ? (
-              <h2 key={index} className="pt-3 text-2xl font-bold text-gray-900 mb-2">
+              <h2
+                key={index}
+                className="pt-3 text-2xl font-bold text-gray-900 mb-2"
+              >
                 {paragraph.replace("##", "").trim()}
               </h2>
             ) : (
@@ -54,9 +67,14 @@ function PostDetail() {
             ),
           )}
         </div>
-        <Link to={post.sourceUrl} className="mt-10 inline-block text-sm font-bold text-white bg-red-500 px-5 py-2 rounded-lg">
+        <a
+          href={post.sourceUrl}
+          target="_blank"
+          rel="noopener noreferrer"
+          className="mt-10 inline-block text-sm font-bold text-white bg-red-500 px-5 py-2 rounded-lg hover:opacity-80"
+        >
           Read Original Article
-        </Link>
+        </a>
       </article>
 
       <Footer />
