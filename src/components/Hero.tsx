@@ -16,7 +16,7 @@ function Hero() {
           <div className="my-4 flex flex-wrap items-center gap-3">
             <Link
               to="/register"
-              className="rounded-4xl bg-blue-500 px-4 py-3 text-sm font-bold text-white hover:opacity-80 sm:px-8 sm:text-lg"
+              className="rounded-4xl bg-red-500 px-4 py-3 text-sm font-bold text-white hover:opacity-80 sm:px-8 sm:text-lg"
             >
               Start Writing
             </Link>
