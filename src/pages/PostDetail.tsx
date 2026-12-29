@@ -34,9 +34,16 @@ function PostDetail() {
         )}
 
         <h1 className="mt-8 text-4xl font-bold leading-tight">{post.title}</h1>
-        <p className="mt-4 text-lg leading-relaxed text-gray-600">
-          {post.description}
-        </p>
+      <div className="mt-10 space-y-6 text-base leading-8 text-gray-700">
+        {post.content.split("\n\n").map((paragraph, index) => 
+        paragraph.startsWith('##') ? (
+          <h2 key={index} className="pt-4 text-2xl font-bold text-gray-900">
+            {paragraph.replace("##", "").trim()}
+          </h2>
+        ) : (
+          <p key={index}>{paragraph}</p>
+        ))}
+      </div>
         <div className="flex items-center justify-between mt-6">
           <span className="text-sm text-gray-500">By {post.author}</span>
           <time dateTime={post.createdAt} className="text-sm text-gray-500">
